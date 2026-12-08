@@ -1,0 +1,7 @@
+﻿끈 상태 {'map_name': 'random20_r2'}: 행동 5개, 11679스텝 비교 → 같음
+끈 상태 {'map_name': 'random20_r2', 'cautious_action': 1, 'wait_action': 1}: 행동 7개, 12040스텝 비교 → 같음
+끈 상태 {'map_name': 'random20_ret_r2', 'start_outside': 1}: 행동 5개, 19973스텝 비교 → 같음
+끈 상태 {'map_name': 'random20_ret_r2', 'return_home': 1, 'cautious_action': 1, 'wait_action': 1}: 행동 7개, 22180스텝 비교 → 같음
+켠 상태 행동 수: 6 | 출발점 행동 번호: 5
+켠 상태 20판: 귀환 단계 도달 16판, 출발점 도착(성공) 16판
+전체: 통과

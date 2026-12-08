@@ -1,0 +1,12 @@
+C:\Users\노트북05\Desktop\2071066_임동현\강화학습\cqb_drone\.venv\Lib\site-packages\stable_baselines3\common\off_policy_algorithm.py:182: UserWarning: `n_steps=3` is ignored because a custom `replay_buffer_class` (`NStepReplayBuffer`) was passed: n-step returns are only set up automatically when `replay_buffer_class` is `None`. To use n-step returns with a custom replay buffer, configure it explicitly, e.g. `replay_buffer_kwargs={"n_steps": 3, "gamma": 0.99}`.
+  warnings.warn(
+[dqn_random20_ret_r2_cnn_ego_fashmhn3kbr5k6_s1 final_model soft1m 100판] 성공 72% | 격추 18% (탐색 중 15, 귀환 중 3) | 시간초과 10% (탐색 중 6, 귀환 중 4) | 탐색률 88.9%
+   귀환 단계 도달 79판 → 도착 72판 (91%) | 성공 평균 287스텝 (그중 귀환 37스텝) | 귀환 중 '출발점으로 한 걸음' 선택 96%
+C:\Users\노트북05\Desktop\2071066_임동현\강화학습\cqb_drone\.venv\Lib\site-packages\stable_baselines3\common\off_policy_algorithm.py:182: UserWarning: `n_steps=3` is ignored because a custom `replay_buffer_class` (`NStepReplayBuffer`) was passed: n-step returns are only set up automatically when `replay_buffer_class` is `None`. To use n-step returns with a custom replay buffer, configure it explicitly, e.g. `replay_buffer_kwargs={"n_steps": 3, "gamma": 0.99}`.
+  warnings.warn(
+[dqn_random20_ret_r2_cnn_ego_fashmhn3kbr5k6_s1 final_model eps10m 100판] 성공 55% | 격추 13% (탐색 중 11, 귀환 중 2) | 시간초과 32% (탐색 중 27, 귀환 중 5) | 탐색률 83.1%
+   귀환 단계 도달 62판 → 도착 55판 (89%) | 성공 평균 322스텝 (그중 귀환 44스텝) | 귀환 중 '출발점으로 한 걸음' 선택 89%
+C:\Users\노트북05\Desktop\2071066_임동현\강화학습\cqb_drone\.venv\Lib\site-packages\stable_baselines3\common\off_policy_algorithm.py:182: UserWarning: `n_steps=3` is ignored because a custom `replay_buffer_class` (`NStepReplayBuffer`) was passed: n-step returns are only set up automatically when `replay_buffer_class` is `None`. To use n-step returns with a custom replay buffer, configure it explicitly, e.g. `replay_buffer_kwargs={"n_steps": 3, "gamma": 0.99}`.
+  warnings.warn(
+[dqn_random20_ret_r2_cnn_ego_fashmhn3kbr5k6_s1 best_model soft1m 100판] 성공 71% | 격추 18% (탐색 중 15, 귀환 중 3) | 시간초과 11% (탐색 중 5, 귀환 중 6) | 탐색률 88.7%
+   귀환 단계 도달 80판 → 도착 71판 (89%) | 성공 평균 282스텝 (그중 귀환 44스텝) | 귀환 중 '출발점으로 한 걸음' 선택 87%

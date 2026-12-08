@@ -1,0 +1,32 @@
+C:\Users\OWNER\Desktop\2071066_임동현\강화학습\cqb_drone\.venv\Lib\site-packages\stable_baselines3\common\off_policy_algorithm.py:182: UserWarning: `n_steps=3` is ignored because a custom `replay_buffer_class` (`NStepReplayBuffer`) was passed: n-step returns are only set up automatically when `replay_buffer_class` is `None`. To use n-step returns with a custom replay buffer, configure it explicitly, e.g. `replay_buffer_kwargs={"n_steps": 3, "gamma": 0.99}`.
+  warnings.warn(
+dqn eps0.0 s0 | 80%: 성공 10% (104스텝) | 85%: 성공 8% (107스텝) | 90%: 성공 7% (113스텝) | 95%: 성공 4% (152스텝) | 95% 환경 판정 일치 100/100
+C:\Users\OWNER\Desktop\2071066_임동현\강화학습\cqb_drone\.venv\Lib\site-packages\stable_baselines3\common\off_policy_algorithm.py:182: UserWarning: `n_steps=3` is ignored because a custom `replay_buffer_class` (`NStepReplayBuffer`) was passed: n-step returns are only set up automatically when `replay_buffer_class` is `None`. To use n-step returns with a custom replay buffer, configure it explicitly, e.g. `replay_buffer_kwargs={"n_steps": 3, "gamma": 0.99}`.
+  warnings.warn(
+dqn eps0.05 s0 | 80%: 성공 52% (247스텝) | 85%: 성공 46% (278스텝) | 90%: 성공 40% (296스텝) | 95%: 성공 36% (341스텝) | 95% 환경 판정 일치 100/100
+C:\Users\OWNER\Desktop\2071066_임동현\강화학습\cqb_drone\.venv\Lib\site-packages\stable_baselines3\common\off_policy_algorithm.py:182: UserWarning: `n_steps=3` is ignored because a custom `replay_buffer_class` (`NStepReplayBuffer`) was passed: n-step returns are only set up automatically when `replay_buffer_class` is `None`. To use n-step returns with a custom replay buffer, configure it explicitly, e.g. `replay_buffer_kwargs={"n_steps": 3, "gamma": 0.99}`.
+  warnings.warn(
+dqn eps0.1 s0 | 80%: 성공 67% (270스텝) | 85%: 성공 59% (278스텝) | 90%: 성공 51% (308스텝) | 95%: 성공 46% (344스텝) | 95% 환경 판정 일치 100/100
+C:\Users\OWNER\Desktop\2071066_임동현\강화학습\cqb_drone\.venv\Lib\site-packages\stable_baselines3\common\off_policy_algorithm.py:182: UserWarning: `n_steps=3` is ignored because a custom `replay_buffer_class` (`NStepReplayBuffer`) was passed: n-step returns are only set up automatically when `replay_buffer_class` is `None`. To use n-step returns with a custom replay buffer, configure it explicitly, e.g. `replay_buffer_kwargs={"n_steps": 3, "gamma": 0.99}`.
+  warnings.warn(
+dqn_random20_r2_cnn_ego_fashmn3d_s0 격추 25판 / 100판
+  감시 구역 몰랐음: 2 (8%)
+  감시 구역 알고 있었음: 23 (92%)
+  소음 들킴(옆칸/돌아봄): 11 (44%)
+  소음 아님: 14 (56%)
+  적 종류:patrol: 11 (44%)
+  적 종류:patrol_scan: 11 (44%)
+  적 종류:rotate: 3 (12%)
+  행동:경계 자동: 6 (24%)
+  행동:직접: 19 (76%)
+C:\Users\OWNER\Desktop\2071066_임동현\강화학습\cqb_drone\.venv\Lib\site-packages\stable_baselines3\common\off_policy_algorithm.py:182: UserWarning: `n_steps=3` is ignored because a custom `replay_buffer_class` (`NStepReplayBuffer`) was passed: n-step returns are only set up automatically when `replay_buffer_class` is `None`. To use n-step returns with a custom replay buffer, configure it explicitly, e.g. `replay_buffer_kwargs={"n_steps": 3, "gamma": 0.99}`.
+  warnings.warn(
+
+== dqn_random20_r2_cnn_eg dqn eps0.1 @random20_r2 (100판, 적 수 평균 2.3명)
+  탐색률 78.5% | 성공 46% | 격추 25% | 시간초과 29% | 성공 기준 평균 91.4%
+  [시간초과 29판] 최종 탐색률/성공기준: ≥95% 14% | 85~95% 34% | 70~85% 34% | <70% 17%  (평균 81%)
+  마지막으로 새 칸을 본 스텝: 평균 411 | 중앙값 394 | 400스텝 이전에 멈춤 52%  (최대 800스텝)
+  끝났을 때 가장 가까운 안 본 칸까지 거리: 평균 9.1칸 | 중앙값 10칸 | 닿을 수 없음 0%
+  방문한 서로 다른 칸 수 평균 89  (800스텝 중)
+  [성공 46판] 평균 344스텝
+dqn_random20_r2_cnn_ego_fashmn3d_s0 최선 행동: 직접 78.7% | 경계 21.3%

@@ -1,0 +1,12 @@
+C:\Users\노트북05\Desktop\2071066_임동현\강화학습\cqb_drone\.venv\Lib\site-packages\stable_baselines3\common\off_policy_algorithm.py:182: UserWarning: `n_steps=3` is ignored because a custom `replay_buffer_class` (`NStepReplayBuffer`) was passed: n-step returns are only set up automatically when `replay_buffer_class` is `None`. To use n-step returns with a custom replay buffer, configure it explicitly, e.g. `replay_buffer_kwargs={"n_steps": 3, "gamma": 0.99}`.
+  warnings.warn(
+[dqn_random20_ret_r2_cnn_ego_fashmhn3_s1 final_model eps10 100판] 성공 1% | 격추 8% (탐색 중 8, 귀환 중 0) | 시간초과 91% (탐색 중 90, 귀환 중 1) | 탐색률 39.1%
+   귀환 단계 도달 2판 → 도착 1판 (50%) | 성공 평균 662스텝 (그중 귀환 118스텝) | 귀환 중 '출발점으로 한 걸음' 선택 20%
+C:\Users\노트북05\Desktop\2071066_임동현\강화학습\cqb_drone\.venv\Lib\site-packages\stable_baselines3\common\off_policy_algorithm.py:182: UserWarning: `n_steps=3` is ignored because a custom `replay_buffer_class` (`NStepReplayBuffer`) was passed: n-step returns are only set up automatically when `replay_buffer_class` is `None`. To use n-step returns with a custom replay buffer, configure it explicitly, e.g. `replay_buffer_kwargs={"n_steps": 3, "gamma": 0.99}`.
+  warnings.warn(
+[dqn_random20_ret_r2_cnn_ego_fashmhn3_s1 final_model soft1 100판] 성공 2% | 격추 16% (탐색 중 16, 귀환 중 0) | 시간초과 82% (탐색 중 80, 귀환 중 2) | 탐색률 48.6%
+   귀환 단계 도달 4판 → 도착 2판 (50%) | 성공 평균 678스텝 (그중 귀환 264스텝) | 귀환 중 '출발점으로 한 걸음' 선택 22%
+C:\Users\노트북05\Desktop\2071066_임동현\강화학습\cqb_drone\.venv\Lib\site-packages\stable_baselines3\common\off_policy_algorithm.py:182: UserWarning: `n_steps=3` is ignored because a custom `replay_buffer_class` (`NStepReplayBuffer`) was passed: n-step returns are only set up automatically when `replay_buffer_class` is `None`. To use n-step returns with a custom replay buffer, configure it explicitly, e.g. `replay_buffer_kwargs={"n_steps": 3, "gamma": 0.99}`.
+  warnings.warn(
+[dqn_random20_ret_r2_cnn_ego_fashmhn3_s1 best_model soft1 100판] 성공 0% | 격추 25% (탐색 중 25, 귀환 중 0) | 시간초과 75% (탐색 중 69, 귀환 중 6) | 탐색률 55.8%
+   귀환 단계 도달 6판 → 도착 0판 (0%) | 성공 평균 nan스텝 (그중 귀환 nan스텝) | 귀환 중 '출발점으로 한 걸음' 선택 14%

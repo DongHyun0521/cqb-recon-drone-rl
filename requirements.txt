@@ -1,0 +1,13 @@
+# Python 3.12
+# PyTorch(CUDA 12.8)는 먼저 따로 설치:
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+# 그다음:
+#   pip install -r requirements.txt
+gymnasium==1.4.0
+stable-baselines3==2.9.2
+pygame==2.6.1
+matplotlib==3.11.2
+numpy==2.5.4
+tensorboard==2.21.0
+tqdm==4.70.1
+rich==15.0.0

@@ -1,0 +1,4 @@
+C:\Users\노트북05\Desktop\2071066_임동현\강화학습\cqb_drone\.venv\Lib\site-packages\stable_baselines3\common\off_policy_algorithm.py:182: UserWarning: `n_steps=3` is ignored because a custom `replay_buffer_class` (`NStepReplayBuffer`) was passed: n-step returns are only set up automatically when `replay_buffer_class` is `None`. To use n-step returns with a custom replay buffer, configure it explicitly, e.g. `replay_buffer_kwargs={"n_steps": 3, "gamma": 0.99}`.
+  warnings.warn(
+dqn_random20_r2_cnn_ego_fashmn3w_s1: 상태 9419개 | Q 평균 16.17 (상태 간 표준편차 9.99) | 1위-2위 차이 평균 0.379, 중앙값 0.263 (Q 크기의 1.6%)
+  행동별 평균 Q: [16.07 16.19 16.23 16.09 16.27] | 최선 행동 비율: [0.144 0.155 0.266 0.26  0.174]

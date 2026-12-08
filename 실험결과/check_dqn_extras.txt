@@ -1,0 +1,7 @@
+1) 끈 상태: 클래스 DQN/CnnPolicy, 초기 신경망 24개 텐서 동일: True
+2) 클래스 DoubleDQN/DuelingCnnPolicy | 목표망도 분리: DuelingHead | 변수 수 기존 6,678,693 → 6,744,742
+   Q = V + A - 평균A: True | 행동 평균 (Q - V) 최대 2.2e-09
+   저장 → DQN.load: 정책 DuelingCnnPolicy, Q 같음 True
+3) 이중 DQN 목표값 = 직접 계산: True | 기존 방식과 다른 표본 64/64 | 평균 목표값 이중 0.175 vs 기존 0.438 | 갱신 횟수 1
+4) 기존: 3,000스텝 13.5초, 갱신 625회
+4) 분리+이중: 3,000스텝 14.7초, 갱신 625회

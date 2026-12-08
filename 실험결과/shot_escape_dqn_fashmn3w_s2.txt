@@ -1,0 +1,9 @@
+C:\Users\노트북05\Desktop\2071066_임동현\강화학습\cqb_drone\.venv\Lib\site-packages\stable_baselines3\common\off_policy_algorithm.py:182: UserWarning: `n_steps=3` is ignored because a custom `replay_buffer_class` (`NStepReplayBuffer`) was passed: n-step returns are only set up automatically when `replay_buffer_class` is `None`. To use n-step returns with a custom replay buffer, configure it explicitly, e.g. `replay_buffer_kwargs={"n_steps": 3, "gamma": 0.99}`.
+  warnings.warn(
+dqn_random20_r2_cnn_ego_fashmn3w_s2 격추 20판 / 100판
+  ① 격추 스텝: 살 수 있는 움직임 없었음: 12 (60%)
+  ① 격추 스텝: 살 수 있는 움직임 있었음: 8 (40%)
+  ② 들킨 스텝: 안 들키는 움직임 없었음: 5 (25%)
+  ② 들킨 스텝: 안 들키는 움직임 있었음: 15 (75%)
+  ② 들킨 칸: 아는 위험 밖: 3 (15%)
+  ② 들킨 칸: 예측 위험 칸: 17 (85%)

@@ -1,0 +1,4 @@
+C:\Users\노트북05\Desktop\2071066_임동현\강화학습\cqb_drone\.venv\Lib\site-packages\stable_baselines3\common\off_policy_algorithm.py:182: UserWarning: `n_steps=3` is ignored because a custom `replay_buffer_class` (`NStepReplayBuffer`) was passed: n-step returns are only set up automatically when `replay_buffer_class` is `None`. To use n-step returns with a custom replay buffer, configure it explicitly, e.g. `replay_buffer_kwargs={"n_steps": 3, "gamma": 0.99}`.
+  warnings.warn(
+[dqn_random20_ret_r2_cnn_ego_fashmhn3kbr5_s1 final_model soft1m 1000판] 성공 75% | 격추 17% (탐색 중 135, 귀환 중 31) | 시간초과 8% (탐색 중 46, 귀환 중 34) | 탐색률 87.8%
+   귀환 단계 도달 819판 → 도착 754판 (92%) | 성공 평균 306스텝 (그중 귀환 58스텝) | 귀환 중 '출발점으로 한 걸음' 선택 77%

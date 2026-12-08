@@ -1,0 +1,20 @@
+﻿.\.venv\Scripts\python.exe : C:\Users\노트북05\Desktop\2071066_임동현\강화학습\cqb_drone\.venv\Lib\site-packages\stable_baselines
+3\common\off_policy_algorithm.py:182: UserWarning: `n_steps=3` is ignored because a custom `replay_buffer_class` (`NSte
+pReplayBuffer`) was passed: n-step returns are only set up automatically when `replay_buffer_class` is `None`. To use n
+-step returns with a custom replay buffer, configure it explicitly, e.g. `replay_buffer_kwargs={"n_steps": 3, "gamma": 
+0.99}`.
+At line:1 char:333
++ ... NG='utf-8'; .\.venv\Scripts\python.exe 실험결과/demo_capture.py *> 실험결과/d ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\노트북05\...gamma": 0.99}`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+시드 10000: PPO success 265스텝 / DQN timeout 800스텝
+시드 10001: PPO success 436스텝 / DQN success 434스텝
+시드 10002: PPO success 215스텝 / DQN success 333스텝
+둘 다 성공: 10002 / PPO만 성공: (10000, 'timeout')
+[같은 맵 10002] PPO: success 215스텝 저장
+[같은 맵 10002] DQN: success 333스텝 저장
+[맵 10000] PPO: success 265스텝 저장
+[맵 10000] DQN: timeout 800스텝 저장

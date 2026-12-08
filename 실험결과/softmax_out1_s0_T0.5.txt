@@ -1,0 +1,1 @@
+[dqn_random20_ret_r2_cnn_ego_fashmn3_s0 final_model 확률 선택 T=0.5] 100판: 성공 54% | 격추 17% | 시간초과 29% | 탐색률 78.2% | 1·2등 Q값 차이 중앙값 0.588

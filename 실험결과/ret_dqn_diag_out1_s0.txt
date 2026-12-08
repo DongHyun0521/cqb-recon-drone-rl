@@ -1,0 +1,8 @@
+C:\Users\노트북05\Desktop\2071066_임동현\강화학습\cqb_drone\.venv\Lib\site-packages\stable_baselines3\common\off_policy_algorithm.py:182: UserWarning: `n_steps=3` is ignored because a custom `replay_buffer_class` (`NStepReplayBuffer`) was passed: n-step returns are only set up automatically when `replay_buffer_class` is `None`. To use n-step returns with a custom replay buffer, configure it explicitly, e.g. `replay_buffer_kwargs={"n_steps": 3, "gamma": 0.99}`.
+  warnings.warn(
+[dqn_random20_ret_r2_cnn_ego_fashmn3_s0 soft1 30판] 성공 16 | 격추 9 | 시간초과 5 | 건물에 한 번도 안 들어감 0판
+   탐색 중 (13929스텝, 실외 36%) 고른 행동: 상 15% 하 16% 좌 17% 우 18% 경계 34%
+      Q값 1등 행동: 상 10% 하 13% 좌 11% 우 16% 경계 49%
+      평균 Q값: 상 6.51 하 6.73 좌 6.72 우 6.72 경계 7.41
+      1·2등 Q값 차이 중앙값 0.590
+   시간초과 5판 마지막 100스텝: 실외 41% | 방문 칸 22.4개 | 끝났을 때 출발점까지 거리 평균 nan칸

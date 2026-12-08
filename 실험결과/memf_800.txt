@@ -1,0 +1,1 @@
+경계 탐색만 safety_shield=1,enemy_memory=800: 성공 80% | 격추 17% | 성공 평균 103스텝
